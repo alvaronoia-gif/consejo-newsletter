@@ -1,99 +1,107 @@
 {
  "schema": "consejo-newsletter/linkedin-chatgpt/1",
- "generado": "2026-11-07T20:24:16.437Z",
+ "generado": "2026-11-14T20:44:23.969Z",
  "modelo": "gpt-6.1-sol",
- "busquedas": 4,
- "coste_total_estimado_usd": 0.1439,
- "segundos": 87.323,
+ "busquedas": 5,
+ "coste_total_estimado_usd": 0.1506,
+ "segundos": 92.806,
  "avisos": [],
  "candidatos": [
   {
-   "formato": "Relato de obra con imagen única · Capítulo 1 · Candidato para el martes 10/11/2026",
-   "tema": "Casa Guadalupe: conservar la arquitectura cambiando cómo se transporta",
-   "texto": "La casa no cabía bajo los puentes.\nLa solución no fue aplastarle el tejado. 🚚\n\nFuera del molde · Capítulo 1.\n\nEn Casa Guadalupe, Asturias, HANGHAR se encontró con una sección que no podía viajar entera, desde la cumbrera hasta el forjado.\n\nEduardo Mediero cuenta en Tectónica que separaron los módulos base de la cubierta, mantuvieron la sección diseñada y duplicaron el número de módulos.\n\nMe interesa ese pulso, porque el camión tiene unas medidas, pero no debería llevar también el lápiz del arquitecto.\n\nLa fábrica puede poner condiciones sin quedarse con la última palabra sobre la forma. Ahí hay LIBERTAD de proyecto!!!\n\nY ojo, su autor distingue: esta casa está prefabricada, no industrializada. También conviene mirar detrás de las etiquetas.\n\nUn abrazo 👋\n\n#FueraDelMolde #ConstrucciónIndustrializada #Arquitectura\n\nLa semana que viene: Trofa, aulas repetidas que dibujan patios distintos.",
-   "caracteres": 897,
-   "gancho_siguiente": "La semana que viene: Trofa, aulas repetidas que dibujan patios distintos.",
-   "imagen_prompt_en": "Photorealistic editorial architectural illustration, conceptual rather than a documentary photograph of an existing project. A prefabricated steel-framed house under assembly in a lush northern Spanish landscape, clearly separate pitched-roof modules suspended above aligned rectangular base modules, preserving a generous roof profile. A stationary transport truck nearby provides scale. Overcast Atlantic daylight, realistic construction joints, restrained composition, architectural photography, vertical 4:5 crop. No text, no logos, no watermarks.",
+   "formato": "Relato de una decisión de proyecto. Candidato para el martes 17/11/2026; capítulo inicial de serie.",
+   "tema": "Casa Guadalupe: separar cubierta y módulos base para conservar la arquitectura frente a los condicionantes del transporte.",
+   "texto": "Un puente casi le cambia el peinado a una casa. 🏠\nY la cubierta se quedó como estaba.\n\nFuera del molde · Capítulo 01\n\nEn Casa Guadalupe, de HANGHAR, en Asturias, la sección completa no cabía bajo los puentes durante el transporte, según explica Eduardo Mediero en Tectónica.\n\nLa salida fue separar los módulos de cubierta de los módulos base, mantener la forma proyectada y duplicar el número de módulos.\n\nMe interesa ese pulso, adaptar el montaje para no ponerle a la arquitectura el uniforme del camión. El gálibo cuenta, pero no debería llevarse todo el lápiz.\n\nAhí veo la LIBERTAD que merece la pena discutir, compañer@s, decidir qué se repite y qué no tiene por qué repetirse. Con cabeza!!!\n\nUn abrazo 👋\n\n#FueraDelMolde #ConstrucciónIndustrializada #Arquitectura\n\nLa semana que viene: un pabellón prefabricado en A Coruña que cambió de río.",
+   "caracteres": 845,
+   "gancho_siguiente": "La semana que viene: un pabellón prefabricado en A Coruña que cambió de río.",
+   "imagen_prompt_en": "Photorealistic editorial architectural concept image, not a documentary reconstruction: a prefabricated steel-framed house assembly in a green northern Spanish landscape, a separate pitched-roof module suspended above the base modules by a crane, clearly showing how roof and occupied volume travel separately, believable lifting rigging and construction details, soft overcast Atlantic daylight, restrained colors, eye-level architectural photography, no text, no logos, no watermarks.",
    "datos": [
     {
-     "dato": "Casa Guadalupe es un proyecto de HANGHAR, de Eduardo Mediero, situado en Asturias y con estructura metálica. ([tectonica.archi](https://tectonica.archi/projects/vivienda-unifamiliar-industrializada-elevada-sobre-el-paisaje-asturiano-por-hanghar/))",
-     "medio": "Tectónica · presentación del proyecto y entrevista con Eduardo Mediero",
+     "dato": "Casa Guadalupe es un proyecto de HANGHAR, de Eduardo Mediero, situado en Asturias. ([tectonica.archi](https://tectonica.archi/projects/vivienda-unifamiliar-industrializada-elevada-sobre-el-paisaje-asturiano-por-hanghar/?trk=public_post_comment-text))",
+     "medio": "Tectónica; entrevista directa con Eduardo Mediero",
      "url": "https://tectonica.archi/projects/vivienda-unifamiliar-industrializada-elevada-sobre-el-paisaje-asturiano-por-hanghar/",
-     "fecha": null,
+     "fecha": "2026-09-01",
      "estado_lectura": "EXTRACTO",
      "cita_literal": null
     },
     {
-     "dato": "Mediero explica que la sección completa no cabía bajo los puentes; separaron los módulos base y la cubierta, conservaron la sección y duplicaron los módulos. ([tectonica.archi](https://tectonica.archi/projects/vivienda-unifamiliar-industrializada-elevada-sobre-el-paisaje-asturiano-por-hanghar/))",
-     "medio": "Tectónica · testimonio directo de Eduardo Mediero, apartado «Transporte, cortes y módulos»",
+     "dato": "Mediero explica que la sección completa no cabía bajo los puentes. ([tectonica.archi](https://tectonica.archi/projects/vivienda-unifamiliar-industrializada-elevada-sobre-el-paisaje-asturiano-por-hanghar/?trk=public_post_comment-text))",
+     "medio": "Tectónica; entrevista directa con Eduardo Mediero",
      "url": "https://tectonica.archi/projects/vivienda-unifamiliar-industrializada-elevada-sobre-el-paisaje-asturiano-por-hanghar/",
-     "fecha": null,
+     "fecha": "2026-09-01",
      "estado_lectura": "EXTRACTO",
-     "cita_literal": "Finalmente, se mantuvo la sección de la casa y se dividió el conjunto"
+     "cita_literal": "El problema era que esa sección no cabía bajo los puentes."
     },
     {
-     "dato": "El arquitecto distingue expresamente entre prefabricación e industrialización al describir esta casa. ([tectonica.archi](https://tectonica.archi/projects/vivienda-unifamiliar-industrializada-elevada-sobre-el-paisaje-asturiano-por-hanghar/))",
-     "medio": "Tectónica · testimonio directo de Eduardo Mediero, apartado «Del proyecto tradicional a la prefabricación»",
+     "dato": "Se mantuvo la sección proyectada separando cubierta y módulos base, lo que duplicó los módulos. ([tectonica.archi](https://tectonica.archi/projects/vivienda-unifamiliar-industrializada-elevada-sobre-el-paisaje-asturiano-por-hanghar/?trk=public_post_comment-text))",
+     "medio": "Tectónica; entrevista directa con Eduardo Mediero",
      "url": "https://tectonica.archi/projects/vivienda-unifamiliar-industrializada-elevada-sobre-el-paisaje-asturiano-por-hanghar/",
-     "fecha": null,
+     "fecha": "2026-09-01",
      "estado_lectura": "EXTRACTO",
      "cita_literal": null
     },
     {
-     "dato": "El adelanto corresponde al proyecto de guardería de depA Architects en Trofa: aulas con un mismo módulo constructivo, galería continua y patios protegidos. ([depa.pt](https://depa.pt/Work))",
-     "medio": "depA Architects · memoria del proyecto KINDERGARTEN",
-     "url": "https://depa.pt/Work",
+     "dato": "El adelanto corresponde a Habitar el Río: prefabricación en A Coruña y posterior reconstrucción junto al Urbión. ([static1.squarespace.com](https://static1.squarespace.com/static/6727a2aadeffc04f0d6f3abe/t/689f31549723ce3f8d490b05/1755263316478/ep_Habitar%2Bel%2BRio_ENG.pdf))",
+     "medio": "Erazo Pugliese; dossier del proyecto, página 5",
+     "url": "https://static1.squarespace.com/static/6727a2aadeffc04f0d6f3abe/t/689f31549723ce3f8d490b05/1755263316478/ep_Habitar%2Bel%2BRio_ENG.pdf",
      "fecha": null,
      "estado_lectura": "EXTRACTO",
      "cita_literal": null
     }
    ],
-   "por_que_es_original": "Aparta la mirada de la foto de la grúa y la lleva a una negociación concreta entre transporte y forma arquitectónica. La metáfora del camión que quiere llevar el lápiz es una interpretación editorial, no una declaración del arquitecto. Abre una cadena cuyo siguiente capítulo desarrolla el segundo candidato.",
+   "por_que_es_original": "El protagonista es una decisión de despiece, no la habitual fotografía de la grúa. Convierte el conflicto entre transporte y forma arquitectónica en una imagen cercana y divertida, sin presentar la prefabricación como un catálogo obligatorio. Abre una cadena sobre las decisiones menos visibles de cada proyecto.",
    "verificacion": "V1_reportado_por_IA_sin_contrastar",
    "nota_validador": null
   },
   {
-   "formato": "Microdespiece por lugares · Carrusel conceptual con texto de acompañamiento · Capítulo 2 de la cadena; alternativa para el martes 10/11/2026",
-   "tema": "Guardería de Trofa: contar la construcción modular desde los huecos entre las piezas",
-   "texto": "Repetir un aula puede servir para no repetir un patio.\nLa gracia está en lo que dejas entre las piezas. 🌿\n\nFuera del molde · Capítulo 2.\n\nDespiece de la guardería de Trofa, Portugal, de depA Architects:\n\nDentro de lo existente: las zonas técnicas y de servicio.\n\nAl lado: construcción modular prefabricada de madera, aulas con el mismo módulo, conectadas por una galería continua.\n\nEntre las piezas: PATIOS protegidos, el hueco también forma parte del proyecto.\n\nMe gusta darle la vuelta al catálogo, mirar lo que ocurre entre un módulo y el siguiente, ahí es donde una repetición puede dejar sitio a la infancia.\n\nEl módulo se repite, la arquitectura sigue teniendo cosas que decir. Y l@s peques, espacio para descubrirlas. 🙂\n\nUn abrazo.\n\n#FueraDelMolde #ConstrucciónIndustrializada #Arquitectura #Portugal\n\nLa semana que viene: Serralves, dos módulos y seis bloques de granito para alojar gallinas.",
-   "caracteres": 900,
-   "gancho_siguiente": "La semana que viene: Serralves, dos módulos y seis bloques de granito para alojar gallinas.",
-   "imagen_prompt_en": "Photorealistic editorial architectural illustration, a conceptual interpretation rather than an exact reconstruction of the Trofa kindergarten. Child-height view from a continuous glazed gallery towards several sheltered courtyards between repeated timber-framed classroom pavilions, attached to a retained existing building. Emphasize the outdoor voids and their different spatial proportions rather than isolated modules. Soft northern Portuguese daylight, realistic timber grain, subtle signs of everyday school use, no identifiable children. Vertical 4:5 composition suitable for an architectural carousel cover. No text, no logos, no watermarks.",
+   "formato": "Ficha de viaje con escalas. Candidato alternativo para el martes 17/11/2026; capítulo inicial de la misma serie.",
+   "tema": "Habitar el Río: prefabricación colaborativa, un banco incorporado durante la construcción y una segunda ubicación tras el festival.",
+   "texto": "Hay pabellones que terminan un festival y hacen las maletas. 🧳\nEste, además, cambió de río.\n\nFuera del molde · Capítulo 01\n\nFicha de viaje de Habitar el Río, de Erazo Pugliese:\n\nOrigen: A Coruña, prefabricación con estudiantes de CESUGA.\n\nPrimera parada: el Ebro, en Logroño, para Concéntrico 2025. Durante la construcción añadieron un banco para quienes preparaban allí su equipo.\n\nSegunda parada: Viniegra de Abajo, junto al Urbión, donde fue trasladado y reconstruido tras el festival.\n\nMe gusta pensar la prefabricación así, como una caja de herramientas que permite volver a empezar en otro lugar, sin obligar a que todos los lugares se parezcan.\n\nY ese banco añadido me parece una buena vacuna contra el diseño que se olvida de ESCUCHAR. Un abrazo 👋\n\n#FueraDelMolde #Prefabricación #EspacioPúblico\n\nLa semana que viene: una casa asturiana cuya cubierta no se dejó peinar por un puente.",
+   "caracteres": 891,
+   "gancho_siguiente": "La semana que viene: una casa asturiana cuya cubierta no se dejó peinar por un puente.",
+   "imagen_prompt_en": "Photorealistic editorial architectural concept image inspired by a relocatable riverside timber pavilion, not a documentary reconstruction: exposed pine framing, plywood elements, translucent white fabric shading and integrated wooden benches on the edge of a concrete river landing in northern Spain, two canoeists preparing their equipment beside a bench, leafy riverbanks, soft summer daylight, candid human scale, realistic timber joints and fabric tension, architectural photography, no text, no logos, no watermarks.",
    "datos": [
     {
-     "dato": "La guardería está en Trofa, Portugal, y su arquitectura corresponde a depA Architects. La memoria concentra las zonas técnicas y de servicio en el edificio preexistente. ([depa.pt](https://depa.pt/Work))",
-     "medio": "depA Architects · memoria del proyecto KINDERGARTEN",
-     "url": "https://depa.pt/Work",
+     "dato": "Habitar el Río, de Erazo Pugliese, se realizó para Concéntrico 2025 en el embarcadero del Ebro, en Logroño. ([concentrico.es](https://concentrico.es/en/habitar-el-rio/))",
+     "medio": "Concéntrico; ficha oficial del festival",
+     "url": "https://concentrico.es/en/habitar-el-rio/",
      "fecha": null,
      "estado_lectura": "EXTRACTO",
      "cita_literal": null
     },
     {
-     "dato": "La ampliación utiliza construcción modular prefabricada de madera; las aulas comparten módulo constructivo y están unidas mediante una galería continua. ([depa.pt](https://depa.pt/Work))",
-     "medio": "depA Architects · memoria del proyecto KINDERGARTEN",
-     "url": "https://depa.pt/Work",
+     "dato": "La estructura combinó prefabricación en A Coruña y montaje en Logroño, con estudiantes de CESUGA. ([static1.squarespace.com](https://static1.squarespace.com/static/6727a2aadeffc04f0d6f3abe/t/689f31549723ce3f8d490b05/1755263316478/ep_Habitar%2Bel%2BRio_ENG.pdf))",
+     "medio": "Erazo Pugliese; dossier del proyecto, página 5",
+     "url": "https://static1.squarespace.com/static/6727a2aadeffc04f0d6f3abe/t/689f31549723ce3f8d490b05/1755263316478/ep_Habitar%2Bel%2BRio_ENG.pdf",
+     "fecha": null,
+     "estado_lectura": "COMPLETO",
+     "cita_literal": "prefabrication in A Coruña and on-site assembly in Logroño."
+    },
+    {
+     "dato": "Durante la construcción se añadió un segundo banco atendiendo al uso del lugar por piragüistas. ([static1.squarespace.com](https://static1.squarespace.com/static/6727a2aadeffc04f0d6f3abe/t/689f31549723ce3f8d490b05/1755263316478/ep_Habitar%2Bel%2BRio_ENG.pdf))",
+     "medio": "Erazo Pugliese; dossier del proyecto, página 5",
+     "url": "https://static1.squarespace.com/static/6727a2aadeffc04f0d6f3abe/t/689f31549723ce3f8d490b05/1755263316478/ep_Habitar%2Bel%2BRio_ENG.pdf",
      "fecha": null,
      "estado_lectura": "EXTRACTO",
-     "cita_literal": "partilham o mesmo módulo construtivo e são unidas por uma galeria contínua"
+     "cita_literal": null
     },
     {
-     "dato": "La memoria describe patios protegidos entre los volúmenes. El texto del estudio reproducido por afasia precisa que esos patios tienen características distintas. ([depa.pt](https://depa.pt/Work))",
-     "medio": "afasia · memoria de depA sobre la guardería modular de Trofa",
-     "url": "https://afasiaarchzine.com/2026/07/creche-modular-em-madeira-trofa-depa/",
-     "fecha": "2026-07-09",
-     "estado_lectura": "COMPLETO",
-     "cita_literal": "forming courtyards with distinct characteristics"
-    },
-    {
-     "dato": "El adelanto corresponde al gallinero de depA para la Fundación Serralves, en Porto: dos módulos simétricos apoyados sobre seis bloques de granito. ([depa.pt](https://depa.pt/Work))",
-     "medio": "depA Architects · memoria del proyecto CHICKEN COOP, SERRALVES FOUNDATION",
-     "url": "https://depa.pt/Work",
+     "dato": "Tras el festival se trasladó y reconstruyó en Viniegra de Abajo, junto al río Urbión. ([static1.squarespace.com](https://static1.squarespace.com/static/6727a2aadeffc04f0d6f3abe/t/689f31549723ce3f8d490b05/1755263316478/ep_Habitar%2Bel%2BRio_ENG.pdf))",
+     "medio": "Erazo Pugliese; dossier del proyecto, página 5",
+     "url": "https://static1.squarespace.com/static/6727a2aadeffc04f0d6f3abe/t/689f31549723ce3f8d490b05/1755263316478/ep_Habitar%2Bel%2BRio_ENG.pdf",
      "fecha": null,
+     "estado_lectura": "EXTRACTO",
+     "cita_literal": null
+    },
+    {
+     "dato": "El adelanto corresponde a Casa Guadalupe: se separaron cubierta y módulos base para conservar su sección frente al condicionante de los puentes. ([tectonica.archi](https://tectonica.archi/projects/vivienda-unifamiliar-industrializada-elevada-sobre-el-paisaje-asturiano-por-hanghar/?trk=public_post_comment-text))",
+     "medio": "Tectónica; entrevista directa con Eduardo Mediero",
+     "url": "https://tectonica.archi/projects/vivienda-unifamiliar-industrializada-elevada-sobre-el-paisaje-asturiano-por-hanghar/",
+     "fecha": "2026-09-01",
      "estado_lectura": "EXTRACTO",
      "cita_literal": null
     }
    ],
-   "por_que_es_original": "Despieza el proyecto mediante «dentro, al lado, entre», en lugar de enumerar prestaciones. El protagonista es el espacio que la repetición deja libre para la infancia. Continúa el adelanto del primer candidato y abre un tercer capítulo de escala inesperada: un gallinero.",
+   "por_que_es_original": "Cuenta el proyecto mediante su itinerario y rescata un detalle humano: el banco añadido al observar una actividad existente. La prefabricación aparece vinculada a escuchar y reutilizar, lejos del discurso de rapidez y precio. Es una alternativa de arranque: permite invertir el orden de los dos casos y mantener el adelanto semanal.",
    "verificacion": "V1_reportado_por_IA_sin_contrastar",
    "nota_validador": null
   }

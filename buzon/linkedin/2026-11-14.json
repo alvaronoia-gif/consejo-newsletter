@@ -1,0 +1,109 @@
+{
+ "schema": "consejo-newsletter/linkedin-chatgpt/1",
+ "generado": "2026-11-14T20:44:23.969Z",
+ "modelo": "gpt-6.1-sol",
+ "busquedas": 5,
+ "coste_total_estimado_usd": 0.1506,
+ "segundos": 92.806,
+ "avisos": [],
+ "candidatos": [
+  {
+   "formato": "Relato de una decisión de proyecto. Candidato para el martes 17/11/2026; capítulo inicial de serie.",
+   "tema": "Casa Guadalupe: separar cubierta y módulos base para conservar la arquitectura frente a los condicionantes del transporte.",
+   "texto": "Un puente casi le cambia el peinado a una casa. 🏠\nY la cubierta se quedó como estaba.\n\nFuera del molde · Capítulo 01\n\nEn Casa Guadalupe, de HANGHAR, en Asturias, la sección completa no cabía bajo los puentes durante el transporte, según explica Eduardo Mediero en Tectónica.\n\nLa salida fue separar los módulos de cubierta de los módulos base, mantener la forma proyectada y duplicar el número de módulos.\n\nMe interesa ese pulso, adaptar el montaje para no ponerle a la arquitectura el uniforme del camión. El gálibo cuenta, pero no debería llevarse todo el lápiz.\n\nAhí veo la LIBERTAD que merece la pena discutir, compañer@s, decidir qué se repite y qué no tiene por qué repetirse. Con cabeza!!!\n\nUn abrazo 👋\n\n#FueraDelMolde #ConstrucciónIndustrializada #Arquitectura\n\nLa semana que viene: un pabellón prefabricado en A Coruña que cambió de río.",
+   "caracteres": 845,
+   "gancho_siguiente": "La semana que viene: un pabellón prefabricado en A Coruña que cambió de río.",
+   "imagen_prompt_en": "Photorealistic editorial architectural concept image, not a documentary reconstruction: a prefabricated steel-framed house assembly in a green northern Spanish landscape, a separate pitched-roof module suspended above the base modules by a crane, clearly showing how roof and occupied volume travel separately, believable lifting rigging and construction details, soft overcast Atlantic daylight, restrained colors, eye-level architectural photography, no text, no logos, no watermarks.",
+   "datos": [
+    {
+     "dato": "Casa Guadalupe es un proyecto de HANGHAR, de Eduardo Mediero, situado en Asturias. ([tectonica.archi](https://tectonica.archi/projects/vivienda-unifamiliar-industrializada-elevada-sobre-el-paisaje-asturiano-por-hanghar/?trk=public_post_comment-text))",
+     "medio": "Tectónica; entrevista directa con Eduardo Mediero",
+     "url": "https://tectonica.archi/projects/vivienda-unifamiliar-industrializada-elevada-sobre-el-paisaje-asturiano-por-hanghar/",
+     "fecha": "2026-09-01",
+     "estado_lectura": "EXTRACTO",
+     "cita_literal": null
+    },
+    {
+     "dato": "Mediero explica que la sección completa no cabía bajo los puentes. ([tectonica.archi](https://tectonica.archi/projects/vivienda-unifamiliar-industrializada-elevada-sobre-el-paisaje-asturiano-por-hanghar/?trk=public_post_comment-text))",
+     "medio": "Tectónica; entrevista directa con Eduardo Mediero",
+     "url": "https://tectonica.archi/projects/vivienda-unifamiliar-industrializada-elevada-sobre-el-paisaje-asturiano-por-hanghar/",
+     "fecha": "2026-09-01",
+     "estado_lectura": "EXTRACTO",
+     "cita_literal": "El problema era que esa sección no cabía bajo los puentes."
+    },
+    {
+     "dato": "Se mantuvo la sección proyectada separando cubierta y módulos base, lo que duplicó los módulos. ([tectonica.archi](https://tectonica.archi/projects/vivienda-unifamiliar-industrializada-elevada-sobre-el-paisaje-asturiano-por-hanghar/?trk=public_post_comment-text))",
+     "medio": "Tectónica; entrevista directa con Eduardo Mediero",
+     "url": "https://tectonica.archi/projects/vivienda-unifamiliar-industrializada-elevada-sobre-el-paisaje-asturiano-por-hanghar/",
+     "fecha": "2026-09-01",
+     "estado_lectura": "EXTRACTO",
+     "cita_literal": null
+    },
+    {
+     "dato": "El adelanto corresponde a Habitar el Río: prefabricación en A Coruña y posterior reconstrucción junto al Urbión. ([static1.squarespace.com](https://static1.squarespace.com/static/6727a2aadeffc04f0d6f3abe/t/689f31549723ce3f8d490b05/1755263316478/ep_Habitar%2Bel%2BRio_ENG.pdf))",
+     "medio": "Erazo Pugliese; dossier del proyecto, página 5",
+     "url": "https://static1.squarespace.com/static/6727a2aadeffc04f0d6f3abe/t/689f31549723ce3f8d490b05/1755263316478/ep_Habitar%2Bel%2BRio_ENG.pdf",
+     "fecha": null,
+     "estado_lectura": "EXTRACTO",
+     "cita_literal": null
+    }
+   ],
+   "por_que_es_original": "El protagonista es una decisión de despiece, no la habitual fotografía de la grúa. Convierte el conflicto entre transporte y forma arquitectónica en una imagen cercana y divertida, sin presentar la prefabricación como un catálogo obligatorio. Abre una cadena sobre las decisiones menos visibles de cada proyecto.",
+   "verificacion": "V1_reportado_por_IA_sin_contrastar",
+   "nota_validador": null
+  },
+  {
+   "formato": "Ficha de viaje con escalas. Candidato alternativo para el martes 17/11/2026; capítulo inicial de la misma serie.",
+   "tema": "Habitar el Río: prefabricación colaborativa, un banco incorporado durante la construcción y una segunda ubicación tras el festival.",
+   "texto": "Hay pabellones que terminan un festival y hacen las maletas. 🧳\nEste, además, cambió de río.\n\nFuera del molde · Capítulo 01\n\nFicha de viaje de Habitar el Río, de Erazo Pugliese:\n\nOrigen: A Coruña, prefabricación con estudiantes de CESUGA.\n\nPrimera parada: el Ebro, en Logroño, para Concéntrico 2025. Durante la construcción añadieron un banco para quienes preparaban allí su equipo.\n\nSegunda parada: Viniegra de Abajo, junto al Urbión, donde fue trasladado y reconstruido tras el festival.\n\nMe gusta pensar la prefabricación así, como una caja de herramientas que permite volver a empezar en otro lugar, sin obligar a que todos los lugares se parezcan.\n\nY ese banco añadido me parece una buena vacuna contra el diseño que se olvida de ESCUCHAR. Un abrazo 👋\n\n#FueraDelMolde #Prefabricación #EspacioPúblico\n\nLa semana que viene: una casa asturiana cuya cubierta no se dejó peinar por un puente.",
+   "caracteres": 891,
+   "gancho_siguiente": "La semana que viene: una casa asturiana cuya cubierta no se dejó peinar por un puente.",
+   "imagen_prompt_en": "Photorealistic editorial architectural concept image inspired by a relocatable riverside timber pavilion, not a documentary reconstruction: exposed pine framing, plywood elements, translucent white fabric shading and integrated wooden benches on the edge of a concrete river landing in northern Spain, two canoeists preparing their equipment beside a bench, leafy riverbanks, soft summer daylight, candid human scale, realistic timber joints and fabric tension, architectural photography, no text, no logos, no watermarks.",
+   "datos": [
+    {
+     "dato": "Habitar el Río, de Erazo Pugliese, se realizó para Concéntrico 2025 en el embarcadero del Ebro, en Logroño. ([concentrico.es](https://concentrico.es/en/habitar-el-rio/))",
+     "medio": "Concéntrico; ficha oficial del festival",
+     "url": "https://concentrico.es/en/habitar-el-rio/",
+     "fecha": null,
+     "estado_lectura": "EXTRACTO",
+     "cita_literal": null
+    },
+    {
+     "dato": "La estructura combinó prefabricación en A Coruña y montaje en Logroño, con estudiantes de CESUGA. ([static1.squarespace.com](https://static1.squarespace.com/static/6727a2aadeffc04f0d6f3abe/t/689f31549723ce3f8d490b05/1755263316478/ep_Habitar%2Bel%2BRio_ENG.pdf))",
+     "medio": "Erazo Pugliese; dossier del proyecto, página 5",
+     "url": "https://static1.squarespace.com/static/6727a2aadeffc04f0d6f3abe/t/689f31549723ce3f8d490b05/1755263316478/ep_Habitar%2Bel%2BRio_ENG.pdf",
+     "fecha": null,
+     "estado_lectura": "COMPLETO",
+     "cita_literal": "prefabrication in A Coruña and on-site assembly in Logroño."
+    },
+    {
+     "dato": "Durante la construcción se añadió un segundo banco atendiendo al uso del lugar por piragüistas. ([static1.squarespace.com](https://static1.squarespace.com/static/6727a2aadeffc04f0d6f3abe/t/689f31549723ce3f8d490b05/1755263316478/ep_Habitar%2Bel%2BRio_ENG.pdf))",
+     "medio": "Erazo Pugliese; dossier del proyecto, página 5",
+     "url": "https://static1.squarespace.com/static/6727a2aadeffc04f0d6f3abe/t/689f31549723ce3f8d490b05/1755263316478/ep_Habitar%2Bel%2BRio_ENG.pdf",
+     "fecha": null,
+     "estado_lectura": "EXTRACTO",
+     "cita_literal": null
+    },
+    {
+     "dato": "Tras el festival se trasladó y reconstruyó en Viniegra de Abajo, junto al río Urbión. ([static1.squarespace.com](https://static1.squarespace.com/static/6727a2aadeffc04f0d6f3abe/t/689f31549723ce3f8d490b05/1755263316478/ep_Habitar%2Bel%2BRio_ENG.pdf))",
+     "medio": "Erazo Pugliese; dossier del proyecto, página 5",
+     "url": "https://static1.squarespace.com/static/6727a2aadeffc04f0d6f3abe/t/689f31549723ce3f8d490b05/1755263316478/ep_Habitar%2Bel%2BRio_ENG.pdf",
+     "fecha": null,
+     "estado_lectura": "EXTRACTO",
+     "cita_literal": null
+    },
+    {
+     "dato": "El adelanto corresponde a Casa Guadalupe: se separaron cubierta y módulos base para conservar su sección frente al condicionante de los puentes. ([tectonica.archi](https://tectonica.archi/projects/vivienda-unifamiliar-industrializada-elevada-sobre-el-paisaje-asturiano-por-hanghar/?trk=public_post_comment-text))",
+     "medio": "Tectónica; entrevista directa con Eduardo Mediero",
+     "url": "https://tectonica.archi/projects/vivienda-unifamiliar-industrializada-elevada-sobre-el-paisaje-asturiano-por-hanghar/",
+     "fecha": "2026-09-01",
+     "estado_lectura": "EXTRACTO",
+     "cita_literal": null
+    }
+   ],
+   "por_que_es_original": "Cuenta el proyecto mediante su itinerario y rescata un detalle humano: el banco añadido al observar una actividad existente. La prefabricación aparece vinculada a escuchar y reutilizar, lejos del discurso de rapidez y precio. Es una alternativa de arranque: permite invertir el orden de los dos casos y mantener el adelanto semanal.",
+   "verificacion": "V1_reportado_por_IA_sin_contrastar",
+   "nota_validador": null
+  }
+ ]
+}
