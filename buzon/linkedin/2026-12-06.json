@@ -1,0 +1,101 @@
+{
+ "schema": "consejo-newsletter/linkedin-chatgpt/1",
+ "generado": "2026-12-06T01:39:14.179Z",
+ "modelo": "gpt-6.1-sol",
+ "busquedas": 7,
+ "coste_total_estimado_usd": 0.14,
+ "segundos": 113.923,
+ "avisos": [],
+ "candidatos": [
+  {
+   "formato": "Relato breve de proyecto · Capítulo 1 · Candidato para el martes 8 de diciembre de 2026",
+   "tema": "Trofa: prefabricar una guardería sin borrar el edificio existente",
+   "texto": "Una guardería prefabricada que empieza por NO tirar lo que ya existe.\nLa fábrica también puede tener memoria. 🧩\n\nPieles con historia · Capítulo 1.\n\nEn Trofa, Portugal, depA Architects concentra los servicios de la guardería en el edificio existente y le acopla una construcción modular prefabricada de madera.\n\nLas aulas comparten módulo, una galería las conecta y entre ellas aparecen patios protegidos.\n\nAhí me interesa detenerme, compañer@s: repetir la pieza no obliga a repetir la experiencia, el hueco también se diseña.\n\nA veces miramos tanto lo que sale del taller que dejamos fuera de la foto lo que merece quedarse.\n\nMe gusta esta forma de coser lo nuevo con lo que había. Un abrazo!!!\n\n#PielesConHistoria #ConstrucciónIndustrializada #Arquitectura #Portugal\n\nLa semana que viene: un museo pensado para guardar sus propias piezas.",
+   "caracteres": 839,
+   "gancho_siguiente": "La semana que viene: un museo pensado para guardar sus propias piezas.",
+   "imagen_prompt_en": "Photorealistic editorial architectural concept inspired by a modular timber kindergarten in northern Portugal, showing a modest existing building connected to new timber classroom volumes, a continuous circulation gallery and sheltered open-air courtyards, child-height camera position, soft Atlantic daylight, realistic construction details and natural material textures, quiet everyday atmosphere, no people, no text, no logos. Clearly an illustrative interpretation, not documentary photography of the actual project. Landscape 4:3 composition.",
+   "datos": [
+    {
+     "dato": "La ficha de depA sitúa Kindergarten en Trofa, Portugal, y lo fecha en 2025; identifica a depA Architects como autoría. ([depa.pt](https://depa.pt/Work))",
+     "medio": "depa architects · web del estudio autor",
+     "url": "https://depa.pt/Work",
+     "fecha": "2025 (año del proyecto; publicación sin fecha indicada)",
+     "estado_lectura": "EXTRACTO",
+     "cita_literal": null
+    },
+    {
+     "dato": "El proyecto concentra las áreas técnicas y de servicio en el edificio preexistente y añade una construcción modular prefabricada de madera. ([depa.pt](https://depa.pt/Work))",
+     "medio": "depa architects · descripción del proyecto Kindergarten",
+     "url": "https://depa.pt/Work",
+     "fecha": null,
+     "estado_lectura": "COMPLETO",
+     "cita_literal": "based on modular prefabricated timber construction"
+    },
+    {
+     "dato": "Las salas comparten módulo constructivo, se conectan mediante una galería continua y configuran patios protegidos entre los volúmenes. ([depa.pt](https://depa.pt/Work))",
+     "medio": "depa architects · descripción del proyecto Kindergarten",
+     "url": "https://depa.pt/Work",
+     "fecha": null,
+     "estado_lectura": "COMPLETO",
+     "cita_literal": "share the same construction module"
+    },
+    {
+     "dato": "El adelanto enlaza con la propuesta de AND-RÉ para Serralves: sus elementos podían formar una unidad de almacenamiento para el propio pabellón. ([and-re.pt](https://and-re.pt/portfolio/serralves-exhibition-pavilion/))",
+     "medio": "AND-RÉ · web del estudio autor",
+     "url": "https://and-re.pt/portfolio/serralves-exhibition-pavilion/",
+     "fecha": "2017 (año del proyecto; publicación sin fecha indicada)",
+     "estado_lectura": "COMPLETO",
+     "cita_literal": "in a self-built storage unit"
+    }
+   ],
+   "por_que_es_original": "Desplaza la conversación desde el objeto prefabricado hacia lo que se conserva y los vacíos que se proyectan. La interpretación propia está en mirar la industrialización como una forma de coser arquitecturas, sin atribuir visitas ni experiencias personales. Abre una cadena que continúa con el segundo candidato.",
+   "verificacion": "V1_reportado_por_IA_sin_contrastar",
+   "nota_validador": null
+  },
+  {
+   "formato": "Ficha de proyecto comentada · Capítulo 2 · Candidato condicionado a haber publicado el capítulo 1",
+   "tema": "Serralves: una propuesta de pabellón itinerante que contempla su propio almacenamiento",
+   "texto": "Un museo que se recoge a sí mismo.\nY el hormigón haciendo de equipaje. 🧳\n\nPieles con historia · Capítulo 2.\n\nDel módulo que abraza lo existente al módulo que se guarda, seguimos tirando del hilo.\n\nProyecto: pabellón itinerante de Serralves, Portugal.\nAutoría: AND-RÉ. Primer premio del concurso de 2017.\n\nSistema: hormigón prefabricado modular.\n\nOjo al detalle: las versiones de 200 y 600 m² usaban los mismos elementos, previstos también para formar su propio almacén.\n\nHablo de una propuesta de concurso, no de una obra ejecutada.\n\nEso es diseñar el DESPUÉS, sin dejarlo en un rincón del plano, pensar dónde dormirá el edificio cuando cierre la exposición.\n\nSeguimos, un abrazo 👋\n\n#PielesConHistoria #ConstrucciónIndustrializada #Arquitectura #Portugal\n\nLa semana que viene: dos módulos y seis apoyos de granito para unas vecinas con plumas.",
+   "caracteres": 843,
+   "gancho_siguiente": "La semana que viene: dos módulos y seis apoyos de granito para unas vecinas con plumas.",
+   "imagen_prompt_en": "Photorealistic conceptual architectural visualization of an imagined travelling exhibition pavilion in Portugal, modular precast concrete components arranged beside a compact storage configuration made from matching components, revealing the relationship between an exhibition space and its packed-away state, restrained museum atmosphere, soft overcast daylight, realistic concrete surfaces and assembly joints, architectural editorial photography aesthetic, no text, no labels, no logos, no people. Illustrative interpretation of a competition concept, not a photograph of a completed building. Landscape 4:3 composition.",
+   "datos": [
+    {
+     "dato": "AND-RÉ fecha el proyecto de Serralves en 2017, indica primer premio y mantiene su estado como propuesta de concurso; no acredita una obra ejecutada. ([and-re.pt](https://and-re.pt/portfolio/serralves-exhibition-pavilion/))",
+     "medio": "AND-RÉ · ficha del proyecto Serralves",
+     "url": "https://and-re.pt/portfolio/serralves-exhibition-pavilion/",
+     "fecha": "2017 (año del proyecto; publicación sin fecha indicada)",
+     "estado_lectura": "EXTRACTO",
+     "cita_literal": null
+    },
+    {
+     "dato": "El encargo planteaba un espacio expositivo itinerante, modular y ampliable; la propuesta de AND-RÉ empleaba hormigón prefabricado modular. ([and-re.pt](https://and-re.pt/portfolio/serralves-exhibition-pavilion/))",
+     "medio": "AND-RÉ · memoria del proyecto Serralves",
+     "url": "https://and-re.pt/portfolio/serralves-exhibition-pavilion/",
+     "fecha": null,
+     "estado_lectura": "COMPLETO",
+     "cita_literal": "a prefab/modular concrete system"
+    },
+    {
+     "dato": "Las propuestas de 200 y 600 m² podían construirse con los mismos elementos, que también permitían configurar su propia unidad de almacenamiento. ([and-re.pt](https://and-re.pt/portfolio/serralves-exhibition-pavilion/))",
+     "medio": "AND-RÉ · memoria del proyecto Serralves",
+     "url": "https://and-re.pt/portfolio/serralves-exhibition-pavilion/",
+     "fecha": null,
+     "estado_lectura": "COMPLETO",
+     "cita_literal": "can be stored by themselves"
+    },
+    {
+     "dato": "El siguiente capítulo queda respaldado por el gallinero de depA para la Fundación de Serralves, en Porto, fechado en 2024: dos módulos simétricos sobre seis bloques de granito. ([depa.pt](https://depa.pt/Work))",
+     "medio": "depa architects · descripción de Chicken Coop, Serralves Foundation",
+     "url": "https://depa.pt/Work",
+     "fecha": "2024 (año del proyecto; publicación sin fecha indicada)",
+     "estado_lectura": "COMPLETO",
+     "cita_literal": "dois módulos simétricos"
+    }
+   ],
+   "por_que_es_original": "Rescata el almacenamiento del edificio, una decisión menos visible que su montaje o su apariencia, y distingue expresamente una propuesta premiada de una obra construida. El formato de ficha rompe con el relato del primer capítulo; el siguiente adelanto lleva la misma mirada modular a un gallinero.",
+   "verificacion": "V1_reportado_por_IA_sin_contrastar",
+   "nota_validador": null
+  }
+ ]
+}
